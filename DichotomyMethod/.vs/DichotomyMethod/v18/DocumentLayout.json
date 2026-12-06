@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651E3E-6A6E-4E4E-8A31-E48F632B764A}|..\\Sorting\\Sorting\\Sorting.csproj|c:\\users\\konstantin\\source\\repos\\sorting\\sorting\\sortmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB821A7-4916-4571-A208-80AC076CF5D3}|theGoldenSectionMethod\\theGoldenSectionMethod.csproj|C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\thegoldensectionmethod\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FAB821A7-4916-4571-A208-80AC076CF5D3}|theGoldenSectionMethod\\theGoldenSectionMethod.csproj|solutionrelative:thegoldensectionmethod\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAB821A7-4916-4571-A208-80AC076CF5D3}|theGoldenSectionMethod\\theGoldenSectionMethod.csproj|c:\\users\\konstantin\\source\\repos\\dichotomymethod\\thegoldensectionmethod\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAB821A7-4916-4571-A208-80AC076CF5D3}|theGoldenSectionMethod\\theGoldenSectionMethod.csproj|solutionrelative:thegoldensectionmethod\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B2D7AF-6666-4692-84AD-1F7D69EC1AAF}|DichotomyMethod\\DichotomyMethod.csproj|c:\\users\\konstantin\\source\\repos\\dichotomymethod\\dichotomymethod\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73B2D7AF-6666-4692-84AD-1F7D69EC1AAF}|DichotomyMethod\\DichotomyMethod.csproj|solutionrelative:dichotomymethod\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48671966-FCAF-4ACE-BA95-B9EAC4C60EF0}|LowSquare\\LowSquare.csproj|c:\\users\\konstantin\\source\\repos\\dichotomymethod\\lowsquare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48671966-FCAF-4ACE-BA95-B9EAC4C60EF0}|LowSquare\\LowSquare.csproj|solutionrelative:lowsquare\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73B2D7AF-6666-4692-84AD-1F7D69EC1AAF}|DichotomyMethod\\DichotomyMethod.csproj|c:\\users\\konstantin\\source\\repos\\dichotomymethod\\dichotomymethod\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73B2D7AF-6666-4692-84AD-1F7D69EC1AAF}|DichotomyMethod\\DichotomyMethod.csproj|solutionrelative:dichotomymethod\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48671966-FCAF-4ACE-BA95-B9EAC4C60EF0}|LowSquare\\LowSquare.csproj|c:\\users\\konstantin\\source\\repos\\dichotomymethod\\lowsquare\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{48671966-FCAF-4ACE-BA95-B9EAC4C60EF0}|LowSquare\\LowSquare.csproj|solutionrelative:lowsquare\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4651E3E-6A6E-4E4E-8A31-E48F632B764A}|..\\Sorting\\Sorting\\Sorting.csproj|c:\\users\\konstantin\\source\\repos\\sorting\\sorting\\sortmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{48671966-FCAF-4ACE-BA95-B9EAC4C60EF0}|LowSquare\\LowSquare.csproj|c:\\users\\konstantin\\source\\repos\\dichotomymethod\\lowsquare\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{48671966-FCAF-4ACE-BA95-B9EAC4C60EF0}|LowSquare\\LowSquare.csproj|solutionrelative:lowsquare\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SortMenu.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\Sorting\\Sorting\\SortMenu.cs",
+              "RelativeDocumentMoniker": "..\\Sorting\\Sorting\\SortMenu.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\Sorting\\Sorting\\SortMenu.cs",
+              "RelativeToolTip": "..\\Sorting\\Sorting\\SortMenu.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAASwC0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:08:49.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SortMenu.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\Sorting\\Sorting\\SortMenu.cs",
+              "RelativeDocumentMoniker": "..\\Sorting\\Sorting\\SortMenu.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\Sorting\\Sorting\\SortMenu.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\Sorting\\Sorting\\SortMenu.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T21:08:46.925Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Square.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\LowSquare\\Square.cs",
+              "RelativeDocumentMoniker": "LowSquare\\Square.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\LowSquare\\Square.cs",
+              "RelativeToolTip": "LowSquare\\Square.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:44:20.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Square.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\LowSquare\\Square.cs",
+              "RelativeDocumentMoniker": "LowSquare\\Square.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\LowSquare\\Square.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "LowSquare\\Square.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:44:12.39Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\DichotomyMethod\\Program.cs",
+              "RelativeDocumentMoniker": "DichotomyMethod\\Program.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\DichotomyMethod\\Program.cs",
+              "RelativeToolTip": "DichotomyMethod\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:43:14.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\LowSquare\\Program.cs",
+              "RelativeDocumentMoniker": "LowSquare\\Program.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\LowSquare\\Program.cs",
+              "RelativeToolTip": "LowSquare\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:26:59.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\DichotomyMethod\\Form1.cs",
+              "RelativeDocumentMoniker": "DichotomyMethod\\Form1.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\DichotomyMethod\\Form1.cs",
+              "RelativeToolTip": "DichotomyMethod\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T20:24:59.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\theGoldenSectionMethod\\Form1.cs",
+              "RelativeDocumentMoniker": "theGoldenSectionMethod\\Form1.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\theGoldenSectionMethod\\Form1.cs",
+              "RelativeToolTip": "theGoldenSectionMethod\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-09T03:35:01.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\theGoldenSectionMethod\\Form1.cs",
+              "RelativeDocumentMoniker": "theGoldenSectionMethod\\Form1.cs",
+              "ToolTip": "C:\\Users\\Konstantin\\source\\repos\\DichotomyMethod\\theGoldenSectionMethod\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "theGoldenSectionMethod\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-24T05:38:26.292Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
